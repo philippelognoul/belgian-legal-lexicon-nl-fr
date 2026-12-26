@@ -1,0 +1,21 @@
+{
+  "name": "belgian-legal-lexicon-nl-fr",
+  "displayName": "Belgian legal lexicon, Dutch-French",
+  "version": "1.4.0",
+  "description": "Fifty Dutch terms of Belgian court procedure, deeds, property law and company law with their French equivalent, each one tied to the article of law where both language versions use it.",
+  "author": {
+    "name": "Philippe Lognoul",
+    "url": "https://bysaro.be/lexique/"
+  },
+  "homepage": "https://bysaro.be/lexique/",
+  "repository": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "legal",
+    "terminology",
+    "belgium",
+    "dutch",
+    "french",
+    "glossary"
+  ]
+}
