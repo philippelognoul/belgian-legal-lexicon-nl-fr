@@ -28,6 +28,7 @@ Belgian statutes are published in Dutch and in French, so the law itself fixes t
 
 Author: Philippe Lognoul, translator since 1992 ([bysaro.com](https://bysaro.com), [ORCID 0009-0000-3951-5667](https://orcid.org/0009-0000-3951-5667)).
 Human-readable version: [bysaro.be/lexique](https://bysaro.be/lexique/) (French) and [bysaro.be/nl/lexicon](https://bysaro.be/nl/lexicon/) (Dutch).
+Plugin for Claude: the lexicon is also published in the Claude directory as “Belgian legal lexicon, Dutch-French”; its source is in [`plugin/`](plugin/).
 
 ## Files
 
