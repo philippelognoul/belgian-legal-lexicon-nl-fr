@@ -9,6 +9,8 @@
   },
   "homepage": "https://bysaro.be/lexique/",
   "repository": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr",
+  "documentationUrl": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr/tree/main/plugin#readme",
+  "supportUrl": "https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr/issues",
   "license": "CC-BY-4.0",
   "keywords": [
     "legal",
