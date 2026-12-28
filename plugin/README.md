@@ -20,7 +20,7 @@ This plugin for Claude holds one skill, `belgian-legal-terms`. Ask for a term in
 | `skills/belgian-legal-terms/references/index.md` | The 50 terms, Dutch and French |
 | `skills/belgian-legal-terms/references/entries/` | One file per term: equivalence, pitfall, sample sentence, quoted provisions and links |
 
-The reference files are generated from `data/lexicon.json` of this repository by `scripts/build_plugin.py`. They hold version 1.4 of the lexicon, of 25 November 2026: 50 terms and 99 references to official Belgian texts.
+The reference files are generated from `data/lexicon.json` of this repository by `scripts/build_plugin.py`. They hold version 1.5 of the lexicon, of 28 December 2026: 50 terms and 99 references to official Belgian texts.
 
 ## Limits
 
@@ -37,7 +37,7 @@ Human-readable version: [bysaro.be/lexique](https://bysaro.be/lexique/) (French)
 
 Lexicon entries: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The quoted provisions come from the official texts linked in each entry.
 
-Please cite: Philippe Lognoul, *Belgian legal lexicon, Dutch-French*, version 1.4, 2026, Zenodo, https://doi.org/10.5281/zenodo.24416443.
+Please cite: Philippe Lognoul, *Belgian legal lexicon, Dutch-French*, version 1.5, 2026, Zenodo, https://doi.org/10.5281/zenodo.24416443.
 
 Questions and corrections: philippe.lognoul@bysaro.com
 

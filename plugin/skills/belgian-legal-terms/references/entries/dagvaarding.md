@@ -17,13 +17,13 @@ In het Belgische burgerlijk procesrecht is de dagvaarding in het Frans de citati
 
 ## Piège de traduction (français)
 
-« Assignation » est le mot du Code de procédure civile français. Devant une juridiction belge, il sonne étranger et désigne un acte d'un autre régime : l'avocat qui lit « assignation » dans une traduction y voit une pièce française. La version française du Code judiciaire ne connaît que la citation, et c'est elle que le texte traduit doit porter.
+« Assignation » est le mot du Code de procédure civile français. Devant une juridiction belge, il sonne étranger et désigne un acte d'un autre régime : l'avocat qui lit « assignation » dans une traduction y voit une pièce française. Le mot de la version française du Code judiciaire est « citation », et c'est lui que le texte traduit doit porter. Le législateur s'y est lui-même laissé prendre : à l'article 1037, alinéa 2, inséré par une loi de 2019, la version française écrit « l'assignation en référé », là où le néerlandais dit « de dagvaarding in kort geding » et où l'alinéa 1er du même article écrit « la citation en référé » (Justel, consulté le 28 décembre 2026).
 
 Produite devant un tribunal français, la pièce belge reste une citation ; une note de traduction en donne alors l'équivalent français.
 
 ## Valkuil bij het vertalen (Nederlands)
 
-« Assignation » is het woord van de Franse Code de procédure civile. Voor een Belgische rechtbank klinkt het vreemd en wijst het op een akte uit een ander stelsel: de advocaat die « assignation » leest in een vertaling, ziet er een Frans stuk in. De Franse versie van het Gerechtelijk Wetboek kent alleen de citation, en dat is het woord dat de vertaling moet dragen.
+« Assignation » is het woord van de Franse Code de procédure civile. Voor een Belgische rechtbank klinkt het vreemd en wijst het op een akte uit een ander stelsel: de advocaat die « assignation » leest in een vertaling, ziet er een Frans stuk in. Het woord van de Franse versie van het Gerechtelijk Wetboek is « citation », en dat is het woord dat de vertaling moet dragen. Ook de wetgever heeft zich er eens in vergist: in artikel 1037, tweede lid, ingevoegd bij een wet van 2019, schrijft de Franse versie « l'assignation en référé », waar het Nederlands « de dagvaarding in kort geding » heeft en het eerste lid van hetzelfde artikel « la citation en référé » (Justel, geraadpleegd op 28 december 2026).
 
 Wordt het Belgische stuk voor een Franse rechtbank gebruikt, dan blijft het een citation; een vertaalnota geeft dan het Franse equivalent.
 

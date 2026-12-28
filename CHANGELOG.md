@@ -2,6 +2,12 @@
 
 ## English
 
+### 1.5 (28 December 2026)
+
+Correction to one entry. The terms, the fields and the number of source references (99) are unchanged.
+
+- `dagvaarding`: the entry said that the French version of the Judicial Code knows only "citation". The noun "assignation" occurs there once, in Article 1037, paragraph 2, inserted by an Act of 2019 ("l’assignation en référé"), where the Dutch text has "de dagvaarding in kort geding". The equivalent, "citation", is unchanged.
+
 ### 1.4 (25 November 2026)
 
 Corrections to 24 of the 50 entries, after a review of each pitfall against the law in force on 25 November 2026. The terms, the fields and the number of source references (99) are unchanged.
@@ -48,6 +54,12 @@ Corrections to 24 of the 50 entries, after a review of each pitfall against the 
 30 terms, their equivalents and source references.
 
 ## Français
+
+### 1.5 (28 décembre 2026)
+
+Correction d’une notice. Les termes, les champs et le nombre de références (99) sont inchangés.
+
+- `dagvaarding` : la notice disait que la version française du Code judiciaire ne connaît que la citation. Le nom « assignation » y figure une fois, à l’article 1037, alinéa 2, inséré par une loi de 2019 (« l’assignation en référé »), là où le néerlandais porte « de dagvaarding in kort geding ». L’équivalent, « citation », est inchangé.
 
 ### 1.4 (25 novembre 2026)
 

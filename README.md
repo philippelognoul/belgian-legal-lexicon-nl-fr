@@ -60,13 +60,13 @@ Ninety-nine references to official Belgian texts: the Judicial Code (Gerechtelij
 
 ## Scope and limits
 
-Version 1.4 of 25 November 2026 holds 50 terms; 24 entries were corrected against the law in force on that date (see `CHANGELOG.md`). Version 1.3 of 21 November 2026 held the same 50 terms, version 1.2 held 40 and version 1.1 held 30; version 1.0 held the terms, their equivalents and the source references only. Later versions will follow any addition to the lexicon on bysaro.be. The entries cover Belgian law only: Dutch legal terms used in the Netherlands often carry another meaning. The lexicon is a translation aid and gives no legal advice.
+Version 1.5 of 28 December 2026 holds 50 terms; the entry `dagvaarding` was corrected. Version 1.4 of 25 November 2026 held the same 50 terms; 24 entries were corrected against the law in force on that date (see `CHANGELOG.md`). Version 1.3 of 21 November 2026 held the same 50 terms, version 1.2 held 40 and version 1.1 held 30; version 1.0 held the terms, their equivalents and the source references only. Later versions will follow any addition to the lexicon on bysaro.be. The entries cover Belgian law only: Dutch legal terms used in the Netherlands often carry another meaning. The lexicon is a translation aid and gives no legal advice.
 
 ## Licence and citation
 
 Lexicon entries: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The quoted provisions come from the official texts linked in each entry.
 
-Please cite: Philippe Lognoul, *Belgian legal lexicon, Dutch-French*, version 1.4, 2026, Zenodo, https://doi.org/10.5281/zenodo.24416443.
+Please cite: Philippe Lognoul, *Belgian legal lexicon, Dutch-French*, version 1.5, 2026, Zenodo, https://doi.org/10.5281/zenodo.24416443.
 
 Archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.24416443; version 1.4: https://doi.org/10.5281/zenodo.24536791
 

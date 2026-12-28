@@ -7,7 +7,7 @@ description: Looks up a term of Belgian law in the Belgian legal lexicon, Dutch-
 
 ## What this skill holds
 
-Fifty Dutch terms of Belgian court procedure, deeds, property law and company law with their French equivalent. Belgian statutes are published in Dutch and in French, so the law itself fixes the equivalent: each entry quotes the provision in both languages, gives the usual translation pitfall and adds one sample sentence. Version 1.4 of the lexicon, of 25 November 2026.
+Fifty Dutch terms of Belgian court procedure, deeds, property law and company law with their French equivalent. Belgian statutes are published in Dutch and in French, so the law itself fixes the equivalent: each entry quotes the provision in both languages, gives the usual translation pitfall and adds one sample sentence. Version 1.5 of the lexicon, of 28 December 2026.
 
 - `references/index.md`: the 50 terms, with their identifier.
 - `references/entries/<identifier>.md`: one file per term.
@@ -29,4 +29,4 @@ Fifty Dutch terms of Belgian court procedure, deeds, property law and company la
 
 ## Credit
 
-When an answer rests on an entry, name the source once: Philippe Lognoul, Belgian legal lexicon, Dutch-French, version 1.4, CC BY 4.0, https://doi.org/10.5281/zenodo.24416443. The page of the term on bysaro.be is given at the top of each entry.
+When an answer rests on an entry, name the source once: Philippe Lognoul, Belgian legal lexicon, Dutch-French, version 1.5, CC BY 4.0, https://doi.org/10.5281/zenodo.24416443. The page of the term on bysaro.be is given at the top of each entry.
