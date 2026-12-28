@@ -4,6 +4,10 @@ title: "Belgian legal lexicon, Dutch-French"
 type: dataset
 version: "1.5"
 doi: 10.5281/zenodo.24416443
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25720954
+    description: "Version 1.5"
 date-released: "2026-12-28"
 license: CC-BY-4.0
 url: "https://bysaro.be/lexique/"

@@ -68,7 +68,7 @@ Lexicon entries: [Creative Commons Attribution 4.0 International](https://creati
 
 Please cite: Philippe Lognoul, *Belgian legal lexicon, Dutch-French*, version 1.5, 2026, Zenodo, https://doi.org/10.5281/zenodo.24416443.
 
-Archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.24416443; version 1.4: https://doi.org/10.5281/zenodo.24536791
+Archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.24416443; version 1.5: https://doi.org/10.5281/zenodo.25720954
 
 ## Français
 
